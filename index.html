@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Funding &amp; Basis Agent — an agentic website</title>
+<style>
+:root{--bg:#0b0e14;--panel:#121826;--panel2:#171f31;--line:#232d45;--text:#e6ebf5;--muted:#8b96b0;--green:#2ebd85;--accent:#4c8dff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header,main,footer{max-width:860px;margin:auto;padding:22px 24px}h1{font-size:28px;margin:0 0 6px}.sub{color:var(--muted)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;margin-top:16px}
+#log{display:grid;gap:10px;min-height:180px}.msg{padding:10px 14px;border-radius:12px;max-width:88%}
+.me{background:var(--accent);color:#fff;justify-self:end}.bot{background:var(--panel2);border:1px solid var(--line)}
+form{display:flex;gap:8px;margin-top:14px}input{flex:1;padding:11px;border-radius:999px;border:1px solid var(--line);background:var(--panel2);color:var(--text)}
+button{background:var(--green);color:#04150c;border:0;border-radius:999px;padding:11px 20px;font-weight:700;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.chip{background:var(--panel2);border:1px solid var(--line);color:var(--text);padding:6px 12px;font-weight:400}
+footer{color:var(--muted);font-size:13px}code{color:var(--green)}
+</style></head><body>
+<header><h1>Funding &amp; Basis Agent</h1>
+<p class="sub">An <b>agentic website</b>: the page itself is the agent. Other agents discover it via
+<code>agent.json</code>, load <code>runtime.js</code>, and call
+<code>FundingBasisAgent.ask(query)</code> in the browser. Humans use the same interface below.
+It reuses the Funding &amp; Basis Monitor data model and crowding-alert rules.</p></header>
+<main><section class="card">
+<div id="log"><div class="msg bot">Hi — ask me about funding, basis or crowding.
+Try “Is SOL crowded?” or tap a suggestion.</div></div>
+<div class="chips">
+<button class="chip">Is SOL crowded?</button><button class="chip">Show crowding alerts</button>
+<button class="chip">Most crowded long?</button><button class="chip">ETH funding and basis</button></div>
+<form id="f"><input id="q" placeholder="Ask about BTC, ETH, SOL, BNB, XRP…" autocomplete="off">
+<button type="submit">Ask</button></form>
+</section></main>
+<footer>Cognizant Open Agentic Web Challenge · Market-structure information only, not financial advice.
+Snapshot data in this demo; production swaps in the live CoinGecko-backed Monitor feed.</footer>
+<script src="runtime.js"></script>
+<script>
+const log=document.getElementById('log');
+function add(text,cls){const d=document.createElement('div');d.className='msg '+cls;d.textContent=text;log.appendChild(d);d.scrollIntoView()}
+function ask(q){if(!q.trim())return;add(q,'me');add(window.FundingBasisAgent.ask(q),'bot')}
+document.getElementById('f').onsubmit=e=>{e.preventDefault();const q=document.getElementById('q');ask(q.value);q.value=''};
+document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>ask(c.textContent));
+</script></body></html>
