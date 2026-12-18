@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:08,000
+This website is itself an agent. Other agents discover it through agent-manifest.json.
+
+2
+00:00:08,000 --> 00:00:18,000
+It answers funding, basis and crowding questions. Ask: is SOL crowded?
+
+3
+00:00:18,000 --> 00:00:32,000
+Answers use one data model and alert rules: extreme funding, funding/basis divergence, basis extremes.
+
+4
+00:00:32,000 --> 00:00:42,000
+Show crowding alerts. Humans and agents use the same interface and the same capabilities.
+
+5
+00:00:42,000 --> 00:00:55,000
+Without a key a local script answers; with your own key an LLM runs the network. Keys go straight to the provider.
+
+6
+00:00:55,000 --> 00:01:10,000
+That is the open agentic web: discoverable, callable, and usable by people.

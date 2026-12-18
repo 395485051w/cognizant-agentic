@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "funding_basis",
+  "front_man": "funding_basis_assistant",
+  "available": false,
+  "reason": "Static bundle; a public MCP facade requires an application host."
+}

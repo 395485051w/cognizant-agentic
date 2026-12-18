@@ -1,7 +1,8 @@
 # Cognizant Open Agentic Web — submission pack (Devpost, deadline 2027-01-11 16:00 UTC / Beijing 01-12 00:00)
 
-Status: registered on Devpost, Working solo (2026-12-16). Project built 2026-12-16.
-Remaining before submit: public repo + hosted page, screenshots, <2min YouTube demo WITH LIN ON CAMERA explaining (AI voice not allowed — schedule in January), Devpost submit form.
+Status: registered on Devpost, Working solo (2026-12-16). Repo https://github.com/395485051w/cognizant-agentic and Pages demo https://395485051w.github.io/cognizant-agentic/ live (2026-12-16).
+Assets ready: screenshot-1.png (Monitor), screenshot-2-chat-sol.png, screenshot-3-agent-json.png, video-broll-60s.mp4 (B-roll only), X-POST.md.
+Remaining: <2min YouTube demo WITH LIN ON CAMERA explaining (AI voice not allowed — Lin agreed, schedule in January), Devpost submit form.
 
 ## Project name
 Funding & Basis Agent — the website is the agent
@@ -28,9 +29,19 @@ It answers symbol lookups ("ETH funding and basis"), crowding/divergence alerts,
 3. Funding & Basis Monitor dashboard (screenshot-1.png included)
 
 ## Checklist
-- [ ] Create public GitHub repo, push all files
-- [ ] Enable GitHub Pages, verify index/agent.json/runtime live
-- [ ] Capture screenshots 1–2
-- [ ] Lin records <2min demo, upload YouTube
+- [x] Create public GitHub repo, push all files
+- [x] Enable GitHub Pages, verify index/agent.json/runtime live
+- [x] Screenshots: Monitor + chat SOL + agent.json; B-roll video rendered
+- [ ] Lin records <2min demo on camera, upload YouTube
 - [ ] Devpost submit: repo, demo URL, video, screenshots, agent.json link
 - [ ] Screenshot confirmation, report to Lin
+
+## Update 2026-12-17 (official FAQ)
+Video rule corrected: Chinese narration + English subtitles and AI voice are
+allowed; Lin on-camera English NOT required. Draft video
+video-demo-zh-en-subs.mp4 (49s) ready for confirmation; re-record on compliant
+site after official runtime copy + conformance pass. Lin approved official-repo handling + GitHub push 2026-12-17; compliant runtime copied, build --check OK, files-only conformance PASS. Video 49s Chinese AI narration + English subtitles ready; YouTube upload + Devpost submit remain (browser).
+Devpost fields: demo https://395485051w.github.io/cognizant-agentic/ ,
+manifest https://395485051w.github.io/cognizant-agentic/agent-manifest.json ,
+network https://395485051w.github.io/cognizant-agentic/funding_basis.network.json ,
+repo https://github.com/395485051w/cognizant-agentic .

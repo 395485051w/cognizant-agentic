@@ -1,0 +1,81 @@
+{
+  "brand": "Funding & Basis Agent",
+  "networks": [
+    {
+      "name": "funding_basis",
+      "front_man": "funding_basis_assistant",
+      "hocon": "./funding_basis.network.json",
+      "description": "Ask about perpetual-futures funding rates, basis, crowding and divergence alerts for BTC, ETH, SOL, BNB and XRP.",
+      "tags": [
+        "agentified-website",
+        "crypto",
+        "market-structure"
+      ],
+      "sample_queries": [
+        "Is SOL crowded?",
+        "Show crowding alerts",
+        "What is the most crowded long?",
+        "ETH funding and basis",
+        "Should I buy SOL now?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "No partner sites. Page-local read actions only."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "funding_basis",
+    "front_man": "funding_basis_assistant",
+    "available": false,
+    "reason": "Static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#1d4ed8"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "funding_basis",
+        "front_man": "funding_basis_assistant",
+        "aliases": [
+          "funding_basis",
+          "funding_basis_assistant"
+        ],
+        "url": "funding_basis"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_market_state",
+      "get_symbol",
+      "get_alerts",
+      "most_crowded"
+    ]
+  }
+}

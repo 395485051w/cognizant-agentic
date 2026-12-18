@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "funding_basis",
+      "front_man": "funding_basis_assistant",
+      "aliases": [
+        "funding_basis",
+        "funding_basis_assistant"
+      ],
+      "url": "funding_basis"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

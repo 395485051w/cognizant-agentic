@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "funding_basis"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}
